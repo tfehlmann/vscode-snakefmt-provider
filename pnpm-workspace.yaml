@@ -9,7 +9,7 @@ minimumReleaseAge: 4320
 
 overrides:
   form-data: 4.0.7
-  js-yaml: 4.3.2
+  js-yaml: 4.3.3
   markdown-it: 14.3.3
   tmp: 0.2.7
   undici: 7.30.2
